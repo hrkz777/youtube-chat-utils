@@ -1,0 +1,70 @@
+{
+	"extensionName": {
+		"message": "YouTube Chat Utils",
+		"description": "拡張機能の名前"
+	},
+	"extensionDescription": {
+		"message": "個人的にYouTubeを使いやすくするためのもの",
+		"description": "拡張機能の説明"
+	},
+	"settingsTitle": {
+		"message": "YouTube Chat Utils 設定"
+	},
+	"maxMessagesLabel": {
+		"message": "最大メッセージ数 (10〜5000)"
+	},
+	"checkIntervalLabel": {
+		"message": "更新頻度 (ms)"
+	},
+	"loggingLabel": {
+		"message": "ログを出力する"
+	},
+	"loggingEnabled": {
+		"message": "有効 (Consoleに出力)"
+	},
+	"loggingDisabled": {
+		"message": "無効"
+	},
+	"autoAllChatLabel": {
+		"message": "チャットを自動で「上位チャット」から「すべてのメッセージ」に切り替える"
+	},
+	"hideNonMembersLabel": {
+		"message": "メンバーシップ（およびスタッフ）以外のメッセージを除外する"
+	},
+	"filterTitle": {
+		"message": "チャットフィルター（文字列）"
+	},
+	"filterTypeContains": {
+		"message": "含む"
+	},
+	"filterTypeStartsWith": {
+		"message": "前方一致"
+	},
+	"filterTypeEndsWith": {
+		"message": "後方一致"
+	},
+	"filterTypeRegex": {
+		"message": "正規表現"
+	},
+	"filterAddButton": {
+		"message": "+"
+	},
+	"filterPlaceholder": {
+		"message": "フィルターする文字列..."
+	},
+	"filterListEmpty": {
+		"message": "登録されたフィルターはありません"
+	},
+	"regexError": {
+		"message": "不正な正規表現です"
+	},
+	"saveButton": {
+		"message": "設定を保存"
+	},
+	"saveSuccess": {
+		"message": "設定を保存しました！"
+	},
+	"saveError": {
+		"message": "エラー: 入力値が不正です。"
+	}
+  }

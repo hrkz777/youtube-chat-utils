@@ -1,0 +1,68 @@
+{
+	"extensionName": {
+	  "message": "YouTube Chat Utils"
+	},
+	"extensionDescription": {
+	  "message": "Extension to reduce memory usage in YouTube Live Chat."
+	},
+	"settingsTitle": {
+	  "message": "YouTube Chat Utils Settings"
+	},
+	"maxMessagesLabel": {
+	  "message": "Max Messages (10–5000)"
+	},
+	"checkIntervalLabel": {
+	  "message": "Update Frequency (ms)"
+	},
+	"loggingLabel": {
+	  "message": "Enable Logging"
+	},
+	"loggingEnabled": {
+	  "message": "Enabled (Output to Console)"
+	},
+	"loggingDisabled": {
+	  "message": "Disabled"
+	},
+	"autoAllChatLabel": {
+	  "message": "Automatically switch from 'Top Chat' to 'All Messages'"
+	},
+	"hideNonMembersLabel": {
+	  "message": "Exclude messages from non-members (and non-staff)"
+	},
+	"filterTitle": {
+		"message": "Chat Filters (String)"
+	},
+	"filterTypeContains": {
+		"message": "Contains"
+	},
+	"filterTypeStartsWith": {
+		"message": "Starts With"
+	},
+	"filterTypeEndsWith": {
+		"message": "Ends With"
+	},
+	"filterTypeRegex": {
+		"message": "Regex"
+	},
+	"filterAddButton": {
+		"message": "+"
+	},
+	"filterPlaceholder": {
+		"message": "Filter text..."
+	},
+	"filterListEmpty": {
+		"message": "No filters registered."
+	},
+	"regexError": {
+		"message": "Invalid regular expression."
+	},
+	"saveButton": {
+	  "message": "Save Settings"
+	},
+	"saveSuccess": {
+	  "message": "Settings saved! They will take effect immediately."
+	},
+	"saveError": {
+	  "message": "Error: Invalid input values."
+	}
+  }
