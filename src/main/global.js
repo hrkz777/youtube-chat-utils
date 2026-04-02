@@ -14,7 +14,7 @@ function consoleLog(logTag, ...args)
 function consoleError(logTag, ...args)
 {
 	// ログが有効かチェック
-	if (settings.logging)
+	if (!settings.logging)
 		return;
 	console.error(logTag, ...args);
 }
