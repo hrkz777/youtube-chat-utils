@@ -141,7 +141,7 @@ function setupChatFilter()
 	// すでに存在する要素に対しても初回フィルタリングを適用
 	const existingMessages = chatContainer.querySelectorAll('yt-live-chat-text-message-renderer');
 	existingMessages.forEach(msg => {
-		if (settings.hideNonMembers && !isMemberMessage(msg))
+		if (settings.hideNonMembers && isNonMemberMessage(msg))
 		{
 			msg.remove();
 		}
