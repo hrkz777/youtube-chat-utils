@@ -20,7 +20,7 @@ function consoleError(logTag, ...args)
 }
 
 // クリック処理
-function dispatchRealClick(el)
+function dispatchRealClick(element)
 {
 	const opt = {
 		bubbles: true,
@@ -29,10 +29,10 @@ function dispatchRealClick(el)
 		view: window
 	};
 
-	el.dispatchEvent(new PointerEvent("pointerdown", opt));
-	el.dispatchEvent(new MouseEvent("mousedown", opt));
-	el.dispatchEvent(new PointerEvent("pointerup", opt));
-	el.dispatchEvent(new MouseEvent("mouseup", opt));
-	el.dispatchEvent(new MouseEvent("click", opt));
+	element.dispatchEvent(new PointerEvent("pointerdown", opt));
+	element.dispatchEvent(new MouseEvent("mousedown", opt));
+	element.dispatchEvent(new PointerEvent("pointerup", opt));
+	element.dispatchEvent(new MouseEvent("mouseup", opt));
+	element.dispatchEvent(new MouseEvent("click", opt));
 }
 
