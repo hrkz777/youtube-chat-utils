@@ -35,7 +35,7 @@ async function getSvgPath(url)
 /**
  * チャットヘッダーにリロードボタンを追加する
  */
-async function addReloadButton()
+async function addReloadButton(retryCount = 0)
 {
 	// SVGを読み込む
 	const pathData = await getSvgPath(RELOAD_SVG_URL);
@@ -43,13 +43,17 @@ async function addReloadButton()
 	// 既にボタンが存在する場合は何もしない
 	if (document.getElementById(ReloadButtonId))
 	{
-		consoleError(ChatReloaderTag, 'すでに追加されています');
 		return;
 	}
 
 	const chatMenuButton = document.querySelector(MenuButtonSelector);
 	if (!chatMenuButton)
 	{
+		if (retryCount < 10)
+		{
+			setTimeout(() => addReloadButton(retryCount + 1), 500);
+			return;
+		}
 		consoleError(ChatReloaderTag, 'チャットメニューボタンが見つかりません');
 		return;
 	}

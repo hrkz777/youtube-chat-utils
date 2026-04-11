@@ -2,6 +2,34 @@
 	"use strict";
 		
 	/**
+	 * チャットモードの切り替えを監視し、切り替わったら再初期化する
+	 */
+	function observeModeChange()
+	{
+		const label = document.querySelector("#label");
+		if (!label)
+		{
+			// まだラベルがない場合は少し待ってから開始
+			setTimeout(observeModeChange, 1000);
+			return;
+		}
+
+		const observer = new MutationObserver(() =>
+		{
+			consoleLog("チャットモードの変更を検知しました。再初期化します");
+			setupCleaner();
+			setupChatFilter();
+			addReloadButton();
+		});
+
+		observer.observe(label, {
+			childList: true,
+			characterData: true,
+			subtree: true
+		});
+	}
+
+	/**
 	 * ライブチャットのDOMがロードされるのを待機し、クリーンアップ処理を開始
 	 */
 	function initialize()
@@ -19,6 +47,9 @@
 			{
 				attemptSwitch();
 			}
+
+			// モード変更の監視を開始
+			observeModeChange();
 		});
 			
 		// 拡張機能の設定が変更されたときに自動で再起動する

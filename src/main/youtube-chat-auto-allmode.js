@@ -59,10 +59,17 @@ function waitAndSelectLive()
 	});
 }
 
-function attemptSwitch()
+function attemptSwitch(retryCount = 0)
 {
 	if (!openDropdown())
+	{
+		if (retryCount < 10)
+		{
+			setTimeout(() => attemptSwitch(retryCount + 1), 500);
+			return;
+		}
 		return;
+	}
 
 	waitAndSelectLive();
 }
